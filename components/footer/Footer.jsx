@@ -10,7 +10,7 @@ const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Duy Lan Le
+            Lan Le
           </a>
           .
         </p>

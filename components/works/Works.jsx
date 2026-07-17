@@ -22,19 +22,19 @@ const Works = () => {
   const portfolioData = [,
     {
       id: "1",
-      tag: "Web Application",
+      tag: "Web & Mobile Application",
       title: "Meta Duelist",
       img: "/images/work_images/ygovietnam.png",
       imgSmall: "/images/work_images/ygovietnam.png",
       bg: "#FEFAF0",
       client: "Themeforest",
-      langages: "C#, Blazor, MAUI",
+      langages: "C#, Blazor, .NET MAUI",
       link: "https://metaduelist.com/",
       linkText: "metaduelist.com",
       github: "https://github.com/arthastheking113",
       githubText: "N/A (Private)",
       description:
-        " Card game information website written in Blazor and MAUI",
+        "Cross-platform Yu-Gi-Oh! card game info platform built with Blazor (web) and .NET MAUI (iOS & Android). Serves thousands of daily users with REST APIs, authentication, offline caching, and scalable cloud-hosted backend services.",
     },
     {
       id: "2",

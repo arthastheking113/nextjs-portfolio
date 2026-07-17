@@ -18,7 +18,7 @@ export default function Document() {
         <meta itemprop="description" content={description}/>
         <meta itemprop="image" content={image}/>
 
-        <meta property="og:url" content="https://duylanle.com"/>
+        <meta property="og:url" content="https://lanle.me"/>
         <meta property="og:type" content="website"/>
         <meta property="og:title" content={title}/>
         <meta property="og:description" content={description}/>
@@ -28,7 +28,7 @@ export default function Document() {
         <meta name="twitter:title" content={title}/>
         <meta name="twitter:description" content={description}/>
         <meta name="twitter:image" content={image}/>
-        <meta content="lan le, duy lan le, software engineer, arthastheking113@gmail.com, lanle97work@gmail.com" name="keywords" />
+        <meta content="lan le, software engineer, arthastheking113@gmail.com, lanle97work@gmail.com" name="keywords" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>

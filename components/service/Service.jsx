@@ -32,6 +32,13 @@ const Service = () => {
       des: "I leverage my interpersonal skills to build strong relationships with stakeholders, clients, and team members.",
       color: "#FF75D8",
       bg: "#FFF0F8",
+    },
+    {
+      icon: "/images/icons/icon-1.svg",
+      title: "Agentic AI Development",
+      des: "I orchestrate AI agents through a plan → design → build → review pipeline to ship production features, keeping human review on everything that merges.",
+      color: "#8774FF",
+      bg: "#F4F1FF",
     }
   ];
 
