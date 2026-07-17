@@ -13,7 +13,7 @@ const Seo = () => {
       <meta itemprop="description" content={description}/>
       <meta itemprop="image" content={image}/>
 
-      <meta property="og:url" content="https://duylanle.com"/>
+      <meta property="og:url" content="https://lanle.me"/>
       <meta property="og:type" content="website"/>
       <meta property="og:title" content={title}/>
       <meta property="og:description" content={description}/>

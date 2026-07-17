@@ -7,13 +7,13 @@ const Intro = () => {
           <div className="col-span-12 space-y-2.5">
             <div className="lg:mr-16">
               <p className="text-gray-lite  dark:text-color-910 leading-7">
-                I&apos;m a Software Engineer with a passion for crafting innovative and efficient solutions. With extensive experience in the software development industry, I have honed my skills and expertise to deliver exceptional results.
+                I&apos;m a Software Engineer with 8+ years of experience building scalable web, mobile, and SaaS applications with ASP.NET Core, C#, .NET MAUI, Blazor, SQL Server, Azure, and AWS. I turn complex requirements into reliable, high-quality software.
               </p>
               <p className="text-gray-lite leading-7 mt-2.5 dark:text-color-910">
-              My technical proficiency encompasses multiple programming languages, frameworks, and tools. Whether it&apos;s designing scalable architectures, developing robust applications, or optimizing performance, I thrive on solving complex challenges and producing high-quality software
+              My work spans the full stack &mdash; designing service and database architectures, building responsive front ends, shipping cross-platform mobile apps with .NET MAUI for iOS and Android, and hardening applications with unit, regression, and end-to-end tests using NUnit, Playwright, and Selenium. I care about performance, maintainability, and clean, SOLID design.
               </p>
               <p className="text-gray-lite leading-7 mt-2.5 dark:text-color-910">
-              As an experience Software Engineer, I possess strong leadership qualities that enable me to guide and mentor junior team members. I am adept at fostering collaboration, encouraging knowledge sharing, and inspiring a culture of continuous improvement. I understand the value of effective communication and actively engage with stakeholders to ensure project objectives are met.
+              I also bring strong technical leadership &mdash; mentoring developers, driving code reviews, and partnering with stakeholders in Agile teams. Recently I&apos;ve built AI directly into my workflow and products, orchestrating AI agents through a plan &rarr; design &rarr; build &rarr; review pipeline with human sign-off to ship production features faster without compromising quality.
               </p>
             </div>
           </div>

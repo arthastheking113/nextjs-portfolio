@@ -80,6 +80,11 @@ const Skills = () => {
               link: "https://tailwindcss.com/",
             },
             {
+              img: "/images/frameworks/bootstrap.png",
+              alt: "bootstrap",
+              link: "https://getbootstrap.com/",
+            },
+            {
               img: "/images/frameworks/prisma.png",
               alt: "prisma",
               link: "https://www.prisma.io/",
@@ -103,6 +108,21 @@ const Skills = () => {
               img: "/images/frameworks/maui.png",
               alt: "maui",
               link: "https://learn.microsoft.com/en-us/dotnet/maui/what-is-maui",
+            },
+            {
+              img: "/images/frameworks/android.png",
+              alt: "android",
+              link: "https://www.android.com/",
+            },
+            {
+              img: "/images/frameworks/ios.svg",
+              alt: "ios",
+              link: "https://developer.apple.com/ios/",
+            },
+            {
+              img: "/images/frameworks/docker.svg",
+              alt: "docker",
+              link: "https://www.docker.com/",
             },
           ],
           bg: "#F3FAFF",

@@ -11,9 +11,9 @@ const ResumeCard = () => {
       items: [
         {
           id: 3,
-          date: "2018-2020",
+          date: "AUG 2018 - DEC 2020",
           title: "Computer Science",
-          place: "Southeast Community College",
+          place: "Southeast Community College, Lincoln",
           bg: "#FFF4F4",
         },
       ],
@@ -35,7 +35,7 @@ const ResumeCard = () => {
           bg: "#EEF5FA",
         },
         {
-          date: "JUNE 2020 - DECEMBER 2020",
+          date: "JUNE 2020 - JAN 2021",
           title: ".Net Developer",
           place: "BrightKey",
           bg: "#EEF5FA",
@@ -43,7 +43,7 @@ const ResumeCard = () => {
   
         {
           date: "JANUARY 2020 - MAY 2020",
-          title: "Full Stack .NET Developer",
+          title: "Full Stack Angular + .NET Developer",
           place: "Coder Foundry",
           bg: "#F2F4FF",
         },
