@@ -37,6 +37,21 @@ const Works = () => {
         "Cross-platform Yu-Gi-Oh! card game info platform built with Blazor (web) and .NET MAUI (iOS & Android). Serves thousands of daily users with REST APIs, authentication, offline caching, and scalable cloud-hosted backend services.",
     },
     {
+      id: "5",
+      tag: "Open Source",
+      title: "Blazor.AutoGen",
+      img: "/images/work_images/blazor-autogen.png",
+      imgSmall: "/images/work_images/blazor-autogen.png",
+      bg: "#EEFBF1",
+      langages: "C#, Blazor, Source Generators",
+      link: "https://arthastheking113.github.io/Blazor.AutoGen/",
+      linkText: "Blazor.AutoGen",
+      github: "https://github.com/arthastheking113/Blazor.AutoGen",
+      githubText: "Blazor.AutoGen",
+      description:
+        " C# source generator for Blazor Interactive Auto: write an interface and one server implementation, and it generates the WebAssembly HttpClient proxy, API endpoints and DI registrations at compile time.",
+    },
+    {
       id: "2",
       tag: "Web Application",
       title: "Ecommerce",
